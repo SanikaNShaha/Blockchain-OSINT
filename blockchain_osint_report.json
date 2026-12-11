@@ -1,0 +1,18 @@
+{
+    "project": "Blockchain OSINT",
+    "wallet": "",
+    "generated_at": "2026-12-11T14:59:30.962133",
+    "wallet_database_result": "No match in local demo database",
+    "api_transactions": [],
+    "simulated_transaction_path": [
+        "Victim_Wallet",
+        "Ransom_Address_1A",
+        "Intermediate_Wallet_2B",
+        "Aggregator_Wallet_3C",
+        "Split_A_4D",
+        "Mixer_Entry_5F",
+        "Attacker_Cold_Storage_FINAL"
+    ],
+    "dark_web_correlation": "Not performed - no verified data source connected",
+    "investigation_status": "For analysis"
+}
